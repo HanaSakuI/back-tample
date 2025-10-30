@@ -1,5 +1,5 @@
 # golang-back-template
-go 项目后端框架模板
+go 项目后端框架模板 （用于初始搭建新的golang-web项目）
 
 # 包含
 ## jwt鉴权
@@ -9,7 +9,7 @@ go 项目后端框架模板
 
 # 项目结构
 
-``` json 
+``` txt 
 project/                  # 项目根目录
 ├── cmd/                    # 程序入口
 │   └── api/                # API服务入口
